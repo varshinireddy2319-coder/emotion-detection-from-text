@@ -39,12 +39,9 @@ The application provides an easy-to-use web interface where users can enter any 
 
 emotion-detection-from-text/
 │
-├── app_v2.py                 
-web application
-├── train.py                  
- training script
-├── requirements.txt          
- dependencies
+├── app_v2.py
+├── train.py
+├── requirements.txt
 ├── README.md
 ├── .gitignore
 │
@@ -57,7 +54,7 @@ web application
 │
 └── screenshots/
     ├── home.png
-    └── accuracy.png
+    └── model_accuracy.png
 
 ⚙️ Workflow
 
